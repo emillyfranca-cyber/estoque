@@ -1,4 +1,5 @@
 <?php
+
 require_once __DIR__ . '/includes/init.php';
 
 exigir_login();
@@ -10,7 +11,55 @@ $titulo = 'Produtos';
 require_once __DIR__ . '/includes/header.php';
 ?>
 
-<h2>Essa é a página inicial</h2>
+<section class="destaques">
+
+    <h2>Modelos em <span>destaque</span></h2>
+
+    <p class="subtitulo">
+        Confira alguns dos smartphones da BLACK CELL.
+    </p>
+
+    <div class="modelos">
+
+        <div class="modelo">
+            <img src=imagens/iphone18.jpg alt="iPhone">
+            <h3>iPhone 18 Pro Max</h3>
+            <p>Tecnologia e desempenho em um só aparelho.</p>
+            <h4>R$ 11.900,00</h4>
+        </div>
+
+        <div class="modelo">
+            <img src="imagens/celular.jpg" alt="Smartphone">
+            <h3>Smartphone</h3>
+            <p>Praticidade e inovação para o dia a dia.</p>
+            <h4>R$ 2.499,00</h4>
+        </div>
+
+        <div class="modelo">
+            <img src="imagens/samsung.jpg" alt="Smartphone Samsung">
+            <h3>Smartphone</h3>
+            <p>Praticidade e inovação para o dia a dia.</p>
+            <h4>R$ 2.500,00</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="sobre">
+
+    <h2>Sobre a BLACK CELL</h2>
+
+    <p>
+        A BLACK CELL é uma loja especializada em tecnologia
+        e smartphones. Nosso objetivo é oferecer produtos
+        de qualidade, inovação e confiança aos nossos clientes.
+
+        Trabalhamos com diferentes modelos de celulares,
+        buscando sempre proporcionar uma excelente experiência.
+    </p>
+
+</section>
 
 <?php if (!$produtos): ?>
     <p>Nenhum produto cadastrado. <a href="produto.php">Cadastre o primeiro</a>.</p>

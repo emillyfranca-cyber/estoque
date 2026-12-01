@@ -9,6 +9,9 @@
 <body>
 <?php if (!empty($_SESSION['usuario_id'])): ?>
     <nav>
+        <div class="logo">
+        <div class="logo-icone">BC</div>
+        <h2>BLACK <span>CELL</span></h2></div>
         <a href="index.php">Produtos</a>
         <a href="produto.php">Novo produto</a>
         <a href="historico.php">Histórico</a>
